@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:24:31Z",
+  "generated_at": "2026-12-11T09:47:50Z",
   "github": {
     "profile": {
       "name": "Prakhar Dubey",
@@ -26,7 +26,7 @@
         "monthly_downloads": 394,
         "weekly_downloads": 135,
         "url": "https://www.npmjs.com/package/preact-missing-hooks",
-        "yearly_downloads": 4715
+        "yearly_downloads": 4719
       },
       {
         "name": "hayagriva-llm",
@@ -35,58 +35,58 @@
         "monthly_downloads": 162,
         "weekly_downloads": 44,
         "url": "https://www.npmjs.com/package/hayagriva-llm",
-        "yearly_downloads": 2065
-      },
-      {
-        "name": "@linksense/preact",
-        "version": "1.1.0",
-        "description": "Preact hooks for URL platform detection — useLinksense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
-        "monthly_downloads": 37,
-        "weekly_downloads": 11,
-        "url": "https://www.npmjs.com/package/@linksense/preact",
-        "yearly_downloads": 1136
+        "yearly_downloads": 2069
       },
       {
         "name": "@linksense/vue",
         "version": "1.1.0",
         "description": "Vue composables for URL platform detection — useLinkSense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
-        "monthly_downloads": 34,
-        "weekly_downloads": 13,
+        "monthly_downloads": 50,
+        "weekly_downloads": 19,
         "url": "https://www.npmjs.com/package/@linksense/vue",
-        "yearly_downloads": 1140
+        "yearly_downloads": 1141
       },
       {
-        "name": "@linksense/angular",
+        "name": "@linksense/preact",
         "version": "1.1.0",
-        "description": "Angular service for URL platform detection — LinkSenseService powered by @linksense/core",
-        "monthly_downloads": 33,
-        "weekly_downloads": 10,
-        "url": "https://www.npmjs.com/package/@linksense/angular",
-        "yearly_downloads": 1081
-      },
-      {
-        "name": "@linksense/core",
-        "version": "1.2.0",
-        "description": "Framework-agnostic link/platform detection engine — detect, normalize, and extract data from 50+ platform URLs",
-        "monthly_downloads": 33,
-        "weekly_downloads": 10,
-        "url": "https://www.npmjs.com/package/@linksense/core",
-        "yearly_downloads": 1245
+        "description": "Preact hooks for URL platform detection — useLinksense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
+        "monthly_downloads": 49,
+        "weekly_downloads": 18,
+        "url": "https://www.npmjs.com/package/@linksense/preact",
+        "yearly_downloads": 1137
       },
       {
         "name": "@linksense/react",
         "version": "1.1.0",
         "description": "React hooks for URL platform detection — useLinkSense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
-        "monthly_downloads": 33,
-        "weekly_downloads": 10,
+        "monthly_downloads": 48,
+        "weekly_downloads": 18,
         "url": "https://www.npmjs.com/package/@linksense/react",
-        "yearly_downloads": 1131
+        "yearly_downloads": 1132
+      },
+      {
+        "name": "@linksense/angular",
+        "version": "1.1.0",
+        "description": "Angular service for URL platform detection — LinkSenseService powered by @linksense/core",
+        "monthly_downloads": 47,
+        "weekly_downloads": 17,
+        "url": "https://www.npmjs.com/package/@linksense/angular",
+        "yearly_downloads": 1082
+      },
+      {
+        "name": "@linksense/core",
+        "version": "1.2.0",
+        "description": "Framework-agnostic link/platform detection engine — detect, normalize, and extract data from 50+ platform URLs",
+        "monthly_downloads": 47,
+        "weekly_downloads": 16,
+        "url": "https://www.npmjs.com/package/@linksense/core",
+        "yearly_downloads": 1246
       }
     ],
     "package_count": 7,
-    "monthly_downloads": 726,
-    "weekly_downloads": 233,
-    "yearly_downloads": 12513,
+    "monthly_downloads": 797,
+    "weekly_downloads": 267,
+    "yearly_downloads": 12526,
     "top_package": {
       "name": "preact-missing-hooks",
       "version": "4.12.0",
@@ -94,7 +94,7 @@
       "monthly_downloads": 394,
       "weekly_downloads": 135,
       "url": "https://www.npmjs.com/package/preact-missing-hooks",
-      "yearly_downloads": 4715
+      "yearly_downloads": 4719
     }
   }
 }
