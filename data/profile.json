@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:43:39Z",
+  "generated_at": "2026-12-17T00:58:26Z",
   "github": {
     "profile": {
       "name": "Prakhar Dubey",
@@ -26,7 +26,7 @@
         "monthly_downloads": 412,
         "weekly_downloads": 106,
         "url": "https://www.npmjs.com/package/preact-missing-hooks",
-        "yearly_downloads": 4899
+        "yearly_downloads": 4901
       },
       {
         "name": "hayagriva-llm",
@@ -35,7 +35,7 @@
         "monthly_downloads": 163,
         "weekly_downloads": 43,
         "url": "https://www.npmjs.com/package/hayagriva-llm",
-        "yearly_downloads": 2152
+        "yearly_downloads": 2157
       },
       {
         "name": "@linksense/vue",
@@ -71,7 +71,7 @@
         "monthly_downloads": 47,
         "weekly_downloads": 17,
         "url": "https://www.npmjs.com/package/@linksense/angular",
-        "yearly_downloads": 1135
+        "yearly_downloads": 1141
       },
       {
         "name": "@linksense/core",
@@ -80,13 +80,13 @@
         "monthly_downloads": 47,
         "weekly_downloads": 16,
         "url": "https://www.npmjs.com/package/@linksense/core",
-        "yearly_downloads": 1297
+        "yearly_downloads": 1298
       }
     ],
     "package_count": 7,
     "monthly_downloads": 816,
     "weekly_downloads": 237,
-    "yearly_downloads": 13062,
+    "yearly_downloads": 13076,
     "top_package": {
       "name": "preact-missing-hooks",
       "version": "4.12.0",
@@ -94,7 +94,7 @@
       "monthly_downloads": 412,
       "weekly_downloads": 106,
       "url": "https://www.npmjs.com/package/preact-missing-hooks",
-      "yearly_downloads": 4899
+      "yearly_downloads": 4901
     }
   }
 }
