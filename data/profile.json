@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:58:26Z",
+  "generated_at": "2026-12-17T22:55:22Z",
   "github": {
     "profile": {
       "name": "Prakhar Dubey",
@@ -26,7 +26,7 @@
         "monthly_downloads": 412,
         "weekly_downloads": 106,
         "url": "https://www.npmjs.com/package/preact-missing-hooks",
-        "yearly_downloads": 4901
+        "yearly_downloads": 4945
       },
       {
         "name": "hayagriva-llm",
@@ -35,58 +35,58 @@
         "monthly_downloads": 163,
         "weekly_downloads": 43,
         "url": "https://www.npmjs.com/package/hayagriva-llm",
-        "yearly_downloads": 2157
-      },
-      {
-        "name": "@linksense/vue",
-        "version": "1.1.0",
-        "description": "Vue composables for URL platform detection — useLinkSense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
-        "monthly_downloads": 50,
-        "weekly_downloads": 19,
-        "url": "https://www.npmjs.com/package/@linksense/vue",
-        "yearly_downloads": 1197
+        "yearly_downloads": 2169
       },
       {
         "name": "@linksense/preact",
         "version": "1.1.0",
         "description": "Preact hooks for URL platform detection — useLinksense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
-        "monthly_downloads": 49,
-        "weekly_downloads": 18,
+        "monthly_downloads": 106,
+        "weekly_downloads": 61,
         "url": "https://www.npmjs.com/package/@linksense/preact",
-        "yearly_downloads": 1197
+        "yearly_downloads": 1205
       },
       {
-        "name": "@linksense/react",
+        "name": "@linksense/vue",
         "version": "1.1.0",
-        "description": "React hooks for URL platform detection — useLinkSense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
-        "monthly_downloads": 48,
-        "weekly_downloads": 18,
-        "url": "https://www.npmjs.com/package/@linksense/react",
-        "yearly_downloads": 1185
+        "description": "Vue composables for URL platform detection — useLinkSense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
+        "monthly_downloads": 103,
+        "weekly_downloads": 57,
+        "url": "https://www.npmjs.com/package/@linksense/vue",
+        "yearly_downloads": 1205
       },
       {
         "name": "@linksense/angular",
         "version": "1.1.0",
         "description": "Angular service for URL platform detection — LinkSenseService powered by @linksense/core",
-        "monthly_downloads": 47,
-        "weekly_downloads": 17,
+        "monthly_downloads": 102,
+        "weekly_downloads": 60,
         "url": "https://www.npmjs.com/package/@linksense/angular",
-        "yearly_downloads": 1141
+        "yearly_downloads": 1158
+      },
+      {
+        "name": "@linksense/react",
+        "version": "1.1.0",
+        "description": "React hooks for URL platform detection — useLinkSense, useDetectAll, useNormalizeUrl, useExtractFromUrl",
+        "monthly_downloads": 97,
+        "weekly_downloads": 54,
+        "url": "https://www.npmjs.com/package/@linksense/react",
+        "yearly_downloads": 1194
       },
       {
         "name": "@linksense/core",
         "version": "1.2.0",
         "description": "Framework-agnostic link/platform detection engine — detect, normalize, and extract data from 50+ platform URLs",
-        "monthly_downloads": 47,
-        "weekly_downloads": 16,
+        "monthly_downloads": 93,
+        "weekly_downloads": 53,
         "url": "https://www.npmjs.com/package/@linksense/core",
-        "yearly_downloads": 1298
+        "yearly_downloads": 1309
       }
     ],
     "package_count": 7,
-    "monthly_downloads": 816,
-    "weekly_downloads": 237,
-    "yearly_downloads": 13076,
+    "monthly_downloads": 1076,
+    "weekly_downloads": 434,
+    "yearly_downloads": 13185,
     "top_package": {
       "name": "preact-missing-hooks",
       "version": "4.12.0",
@@ -94,7 +94,7 @@
       "monthly_downloads": 412,
       "weekly_downloads": 106,
       "url": "https://www.npmjs.com/package/preact-missing-hooks",
-      "yearly_downloads": 4901
+      "yearly_downloads": 4945
     }
   }
 }
