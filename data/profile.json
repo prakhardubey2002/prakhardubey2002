@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:23:23Z",
+  "generated_at": "2026-12-20T22:36:36Z",
   "github": {
     "profile": {
       "name": "Prakhar Dubey",
@@ -26,16 +26,16 @@
         "monthly_downloads": 412,
         "weekly_downloads": 106,
         "url": "https://www.npmjs.com/package/preact-missing-hooks",
-        "yearly_downloads": 5031
+        "yearly_downloads": 5041
       },
       {
         "name": "hayagriva-llm",
         "version": "7.0.0",
         "description": "Structured LLM metadata standard for Node.js packages — llm.package.json and llm.package.txt",
-        "monthly_downloads": 163,
-        "weekly_downloads": 43,
+        "monthly_downloads": 255,
+        "weekly_downloads": 120,
         "url": "https://www.npmjs.com/package/hayagriva-llm",
-        "yearly_downloads": 2213
+        "yearly_downloads": 2216
       },
       {
         "name": "@linksense/preact",
@@ -84,9 +84,9 @@
       }
     ],
     "package_count": 7,
-    "monthly_downloads": 1076,
-    "weekly_downloads": 434,
-    "yearly_downloads": 13399,
+    "monthly_downloads": 1168,
+    "weekly_downloads": 511,
+    "yearly_downloads": 13412,
     "top_package": {
       "name": "preact-missing-hooks",
       "version": "4.12.0",
@@ -94,7 +94,7 @@
       "monthly_downloads": 412,
       "weekly_downloads": 106,
       "url": "https://www.npmjs.com/package/preact-missing-hooks",
-      "yearly_downloads": 5031
+      "yearly_downloads": 5041
     }
   }
 }
