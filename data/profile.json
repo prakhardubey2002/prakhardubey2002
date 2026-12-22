@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:36:36Z",
+  "generated_at": "2026-12-22T01:39:50Z",
   "github": {
     "profile": {
       "name": "Prakhar Dubey",
@@ -23,10 +23,10 @@
         "name": "preact-missing-hooks",
         "version": "4.12.0",
         "description": "A lightweight, extendable collection of missing React-like hooks for Preact — plus fresh, powerful new ones designed specifically for modern Preact apps.",
-        "monthly_downloads": 412,
-        "weekly_downloads": 106,
+        "monthly_downloads": 567,
+        "weekly_downloads": 242,
         "url": "https://www.npmjs.com/package/preact-missing-hooks",
-        "yearly_downloads": 5041
+        "yearly_downloads": 5046
       },
       {
         "name": "hayagriva-llm",
@@ -35,7 +35,7 @@
         "monthly_downloads": 255,
         "weekly_downloads": 120,
         "url": "https://www.npmjs.com/package/hayagriva-llm",
-        "yearly_downloads": 2216
+        "yearly_downloads": 2220
       },
       {
         "name": "@linksense/preact",
@@ -84,17 +84,17 @@
       }
     ],
     "package_count": 7,
-    "monthly_downloads": 1168,
-    "weekly_downloads": 511,
-    "yearly_downloads": 13412,
+    "monthly_downloads": 1323,
+    "weekly_downloads": 647,
+    "yearly_downloads": 13421,
     "top_package": {
       "name": "preact-missing-hooks",
       "version": "4.12.0",
       "description": "A lightweight, extendable collection of missing React-like hooks for Preact — plus fresh, powerful new ones designed specifically for modern Preact apps.",
-      "monthly_downloads": 412,
-      "weekly_downloads": 106,
+      "monthly_downloads": 567,
+      "weekly_downloads": 242,
       "url": "https://www.npmjs.com/package/preact-missing-hooks",
-      "yearly_downloads": 5041
+      "yearly_downloads": 5046
     }
   }
 }
