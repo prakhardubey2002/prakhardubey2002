@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:38:19Z",
+  "generated_at": "2026-12-25T23:28:54Z",
   "github": {
     "profile": {
       "name": "Prakhar Dubey",
@@ -26,7 +26,7 @@
         "monthly_downloads": 567,
         "weekly_downloads": 242,
         "url": "https://www.npmjs.com/package/preact-missing-hooks",
-        "yearly_downloads": 5057
+        "yearly_downloads": 5079
       },
       {
         "name": "hayagriva-llm",
@@ -35,7 +35,7 @@
         "monthly_downloads": 255,
         "weekly_downloads": 120,
         "url": "https://www.npmjs.com/package/hayagriva-llm",
-        "yearly_downloads": 2238
+        "yearly_downloads": 2252
       },
       {
         "name": "@linksense/react",
@@ -44,7 +44,7 @@
         "monthly_downloads": 130,
         "weekly_downloads": 40,
         "url": "https://www.npmjs.com/package/@linksense/react",
-        "yearly_downloads": 1225
+        "yearly_downloads": 1235
       },
       {
         "name": "@linksense/angular",
@@ -53,7 +53,7 @@
         "monthly_downloads": 126,
         "weekly_downloads": 32,
         "url": "https://www.npmjs.com/package/@linksense/angular",
-        "yearly_downloads": 1173
+        "yearly_downloads": 1177
       },
       {
         "name": "@linksense/preact",
@@ -71,7 +71,7 @@
         "monthly_downloads": 111,
         "weekly_downloads": 22,
         "url": "https://www.npmjs.com/package/@linksense/vue",
-        "yearly_downloads": 1219
+        "yearly_downloads": 1223
       },
       {
         "name": "@linksense/core",
@@ -80,13 +80,13 @@
         "monthly_downloads": 109,
         "weekly_downloads": 23,
         "url": "https://www.npmjs.com/package/@linksense/core",
-        "yearly_downloads": 1321
+        "yearly_downloads": 1326
       }
     ],
     "package_count": 7,
     "monthly_downloads": 1416,
     "weekly_downloads": 500,
-    "yearly_downloads": 13451,
+    "yearly_downloads": 13510,
     "top_package": {
       "name": "preact-missing-hooks",
       "version": "4.12.0",
@@ -94,7 +94,7 @@
       "monthly_downloads": 567,
       "weekly_downloads": 242,
       "url": "https://www.npmjs.com/package/preact-missing-hooks",
-      "yearly_downloads": 5057
+      "yearly_downloads": 5079
     }
   }
 }
